@@ -1,0 +1,47 @@
+use dioxus::prelude::*;
+
+#[component]
+pub fn Support() -> Element {
+    rsx! {
+        div { class: "max-w-2xl mx-auto p-6 space-y-6",
+            h1 { class: "text-3xl font-bold tracking-tight text-gray-900 dark:text-white", "Support Job Tracker" }
+            p { class: "text-gray-600 dark:text-gray-300",
+                "Job Tracker is open-source and free to use. If you find it helpful in your job search, consider supporting its continued development and maintenance!"
+            }
+
+            div { class: "grid gap-4 sm:grid-cols-2",
+                // Patreon / Ko-Fi Option
+                div { class: "p-5 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm flex flex-col justify-between",
+                    div {
+                        h2 { class: "text-xl font-semibold text-gray-900 dark:text-white mb-2", "Donate on Ko-Fi" }
+                        p { class: "text-sm text-gray-600 dark:text-gray-400 mb-4",
+                            "Buy us a coffee or support via monthly donations to keep the project alive."
+                        }
+                    }
+                    a {
+                        href: "https://ko-fi.com",
+                        target: "_blank",
+                        class: "inline-flex justify-center items-center px-4 py-2 bg-amber-500 hover:bg-amber-600 text-white font-medium rounded-md transition-colors",
+                        "Support on Ko-Fi"
+                    }
+                }
+
+                // Polar.sh Option
+                div { class: "p-5 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg shadow-sm flex flex-col justify-between",
+                    div {
+                        h2 { class: "text-xl font-semibold text-gray-900 dark:text-white mb-2", "Buy via Polar.sh" }
+                        p { class: "text-sm text-gray-600 dark:text-gray-400 mb-4",
+                            "Support open source creators and get access to supporter benefits."
+                        }
+                    }
+                    a {
+                        href: "https://polar.sh",
+                        target: "_blank",
+                        class: "inline-flex justify-center items-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-md transition-colors",
+                        "Back on Polar.sh"
+                    }
+                }
+            }
+        }
+    }
+}
